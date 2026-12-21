@@ -66,6 +66,11 @@ export PATH=$HOME/.config/composer/vendor/bin:$PATH
 export VIRSH_DEFAULT_CONNECT_URI="qemu:///system"
 
 export COMPOSE_MENU=false
+
+# az extensions in one place, whatever AZURE_CONFIG_DIR a project uses (az
+# looks in <config dir>/cliextensions otherwise). The work-laptop playbook
+# installs them here (azure_extension_dir).
+export AZURE_EXTENSION_DIR="$HOME/.local/share/azure/cliextensions"
 {{- end }}
 
 if command -v bat >/dev/null 2>&1; then
